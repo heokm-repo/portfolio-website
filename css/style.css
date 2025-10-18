@@ -1,0 +1,475 @@
+@charset 'UTF-8';
+
+/*
+COLORS
+================================================ */
+/* 커스텀 속성[변수] 사용 */
+:root{
+    --light-blue:#4db1ec;
+    --blue: #1665cc;
+    --purple: #b171bc;
+    --pink: #fe90c3;
+    --orange: #ff9f67;
+    --yellow: #ffd673;
+    --green: #7affa0; 
+    --light-green: #59ffba;
+
+    --black: #222;
+    --light-grey : #333;
+    --dark-grey: #444;
+    --white: #eee;
+
+    --topheader: #333;  
+    --sideheader: #444;
+
+    --cust1: #5a3b72;
+    --cust2: #3f2d76;
+    --cust3: #0c0437;
+    --cust5: #555;
+}
+
+
+/*
+GENERAL STYLING
+================================================ */
+html {
+    font-size: 100%;
+    /* 스무스 스크롤 */
+    scroll-behavior: smooth;
+}
+body {
+    padding-left: 20vw;
+	color: var(--black);
+	font-family: sans-serif;
+    background-color: var(--cust5);
+}
+
+/*
+COMMON
+================================================ */
+p {
+    color: var(--white);
+    line-height: 1.7;
+}
+h2 {
+    font-size: 3rem;
+    margin-bottom: 2rem;
+}
+h1,
+h2 {
+    color: var(--white);
+    padding-bottom: 2rem;
+    text-align: center;
+}
+header,
+h1,
+h2,
+.hero-date {
+    font-family: 'Noto Sans KR', sans-serif;
+}
+section p{
+    color: var(--white);
+}
+
+/* Layout */
+.wrapper {
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 1rem;
+    position: relative;
+    top: -7.5%;
+}
+
+/* TOP HEADER */
+.top-header {
+    background: var(--topheader);
+    padding: 1rem;
+    margin-left: -10%;
+    position: fixed;
+    width: 100%;
+    z-index: 2; /* Higher z-index to ensure it's above the side header */
+    top: 0;
+    max-height: 10vh;
+    overflow: hidden;
+}
+
+/* SIDE HEADER */
+.side-header {
+    background: var(--sideheader);
+    padding: 1rem;
+    position: fixed;
+    height: 100%;
+    z-index: 3;
+    left: 0;
+    max-width: 20vw;
+    overflow: hidden;
+}
+
+.profile-placeholder {
+    font-size: 4rem;
+    text-align: center;
+    padding: 2rem 0;
+    border-radius: 100% / 100%;
+    background: var(--light-grey);
+    margin-bottom: 1rem;
+}
+
+.profile-text{
+    font-size: 30px;
+    font-style:normal;
+}
+.profile-container {
+    padding-bottom: 1.5rem;
+}
+
+/* Adjustments to common styles */
+.top-header .wrapper{
+    display: flex;
+    justify-content: space-between;
+}
+
+.top-header a,
+.side-header a {
+    color: var(--white);
+    font-size: 1.5rem;
+}
+
+/* Slide menu */
+.btn-menu {
+    border: 1px solid rgba(255,255,255,.5);
+    color: var(--white);
+    padding: .5rem 1rem;
+    margin-bottom: 1rem; /* Add space below button */
+    align-self: flex-end; /* Align to the end of the container */
+}
+
+.main-nav {
+    background: var(--topheader);
+    width: 0;
+    overflow: hidden;
+    transition: width .5s;
+}
+
+.main-nav.open-menu {
+    width: auto; /* Auto width to fit content */
+    max-width: 200px; /* Limit maximum width */
+}
+
+.main-nav li {
+    text-align: center;
+    margin: 2rem 0;
+}
+
+.side-header ul li {
+    padding: .25rem;
+}
+
+.side-header ul li a {
+    display: block; /* 링크를 블록 레벨 요소로 설정하여 전체 영역을 차지하도록 함 */
+    padding-left: .5rem;
+    color: var(--white); /* 초기 텍스트 색상 */
+    text-decoration: none; /* 링크 밑줄 제거 */
+    transition: color 0.3s; /* 색상 변화를 부드럽게 만들기 위한 transition */
+}
+
+.side-header ul li a:hover {
+    background-color: var(--white);
+    color: var(--cust4); /* 호버 시 텍스트 색상 변경 */
+}
+.main-nav a {
+    display: block;
+}
+
+
+
+/*
+MAIN
+================================================ */
+/* css로 애니메이션 만들기 – 키 프레임 */
+#main {
+    background: linear-gradient(135deg, var(--light-blue), var(--blue));
+    animation: bg-color 24s infinite;
+    height: 100Vh;
+    display: flex;
+    align-items: center;
+    clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+}
+@keyframes bg-color {
+    0% { background: linear-gradient(135deg, var(--light-blue), var(--blue)); }
+    12.5% { background: linear-gradient(135deg, var(--blue), var(--purple)); }
+    25% { background: linear-gradient(135deg, var(--purple), var(--pink)); }
+    37.5% { background: linear-gradient(135deg, var(--pink), var(--orange)); }
+    50% { background: linear-gradient(135deg, var(--orange), var(--yellow)); }
+    62.5% { background: linear-gradient(135deg, var(--yellow), var(--green)); }
+    75% { background: linear-gradient(135deg, var(--green), var(--light-green)); }
+    87.5% { background: linear-gradient(135deg, var(--light-green), var(--light-blue)); }
+    100% { background: linear-gradient(135deg, var(--light-blue), var(--blue)); }
+}
+
+#main h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1.5rem;
+}
+.main-date {
+    text-align: center;
+    border-top: 3px solid var(--black);
+    border-bottom: 3px solid var(--black);
+    padding: .5rem 0;
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+/*
+ABOUT
+================================================ */
+#about {
+    padding: 4rem 1rem;
+}
+
+/* ABOUT 텍스트 그라데이션 만들기 */
+#about h2 {
+    background: linear-gradient(var(--yellow), var(--orange));
+    background-clip: text;
+    color: rgba(255,255,255,0);
+}
+
+.about-placeholder {
+    font-size: 6rem;
+    text-align: center;
+    background: var(--light-grey);
+    border-radius: 20px;
+    padding: 2rem;
+    margin: 0 3rem 1rem 0;
+    float: left;
+    width: 200px;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#about p {
+    margin-bottom: 2rem;
+}
+
+/*
+PROJECT
+================================================ */
+/* 사선 모양 디자인, 배경 그라데이션 만들기 */
+#project {
+    background-image: linear-gradient(135deg, var(--cust2), var(--purple));
+    padding: 7rem 0;
+    clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+}
+#project h2 {
+    color: var(--white);
+}
+.project-table {
+    color: var(--white);
+    width: 100%;
+}
+.project-table tr {
+    border-bottom: 1px solid rgba(255,255,255,.5);
+}
+.project-table td {
+    display: block;
+    line-height: 1.5;
+}
+.project-date {
+    text-align: center;
+    width: 60%;
+    font-size: 1.125rem;
+    padding-top: 1rem;
+}
+.project-btn {
+    width: 20%;
+    text-align: center;
+    font-size: 1rem;
+    padding-top: 1rem;
+}
+.project-btn :hover{
+    color: var(--pink);
+}
+.project-header{
+    font-weight: bold;
+    font-size: 1.5rem;
+    padding-top: 1rem;
+}
+.project-content {
+    padding-bottom: 1rem;
+}
+
+/*
+SHOOTING-GAME
+================================================ */
+#shooting-game {
+    padding: 4rem 1rem;
+}
+#shooting-game p {
+    color: var(--white);
+    font-size: 1.125rem;
+    line-height: 1.5;
+}
+
+/*
+SOCIAL-NETWORK
+================================================ */
+/* 사선 모양 디자인, 배경 그라데이션 만들기 */
+#social_network {
+    background-image: linear-gradient(-45deg, var(--blue), var(--cust3));
+    padding: 7rem 0;
+    clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+}
+#social_network h2 {
+    color: var(--white);
+}
+#social_network p {
+    color: var(--white);
+    font-size: 1.125rem;
+    line-height: 1.5;
+}
+
+/*
+KILLING-TIME-GAME
+================================================ */
+#killing-time-game {
+    padding: 4rem 1rem;
+}
+#killing-time-game p {
+    color: var(--white);
+    font-size: 1.125rem;
+    line-height: 1.5;
+}
+
+/*
+HOTEL-MANAGEMENT
+================================================ */
+/* 사선 모양 디자인, 배경 그라데이션 만들기 */
+#hotel-management {
+    background-image: linear-gradient(-45deg, var(--cust1), var(--cust3));
+    padding: 7rem 0;
+    clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+}
+#hotel-management h2 {
+    color: var(--white);
+}
+#hotel-management p {
+    color: var(--white);
+    font-size: 1.125rem;
+    line-height: 1.5;
+}
+
+.project-placeholder {
+    width: 90%;
+    display: block;
+    padding: 2rem;
+    margin: auto;
+    background: var(--light-grey);
+    border-radius: 10px;
+    text-align: center;
+    font-size: 1.5rem;
+    color: var(--white);
+}
+
+/*
+DOOR-LOCK
+================================================ */
+#door-lock {
+    padding: 4rem 1rem;
+}
+#door-lock p {
+    color: var(--white);
+    font-size: 1.125rem;
+    line-height: 1.5;
+}
+
+/*thank-you
+FINALLY
+================================================ */
+/* 사선 모양 디자인, 배경 그라데이션 만들기 */
+#finally {
+    text-align: center;
+    background-image: linear-gradient(var(--sideheader), var(--black));
+    padding: 7rem 0;
+    clip-path: polygon(0 0, 100% 10%, 100% 100%, 0 100%);
+}
+#finally h2 {
+    color: var(--white);
+}
+.finally-div {
+    max-width: 480px;
+    margin: 0 auto 5rem;
+}
+.finally-div small {
+    padding-top: 5rem;
+    display: block; /* 블록 요소로 변환하여 가운데 정렬 */
+    margin: 0 auto; /* 수평으로 가운데 정렬 */
+    text-align: center; /* 텍스트를 가운데 정렬 */
+    color: var(--white);
+}  
+#finally p {
+    color: var(--white);
+    font-size: 1.5rem;
+}
+.finally-div p .thank-you {
+    font-size: 1.325em; /* "감사드립니다." 텍스트의 크기를 키웁니다. */
+}
+
+/*
+FOOTER
+================================================ */
+.footer {
+    border-top: 1px solid rgba(255,255,255,0.5);
+    padding-top: 2rem;
+    text-align: center;
+    font-size: .875rem;
+    color: var(--white);
+}
+.footer a {
+    text-decoration: underline;
+}
+/*
+DESKTOP SIZE
+================================================ */
+@media (min-width: 600px) {
+/* Common */
+    h2 {
+        font-size: 5rem;
+    }
+
+/* Header */
+    .btn-menu {
+        display: none;
+    }
+    .main-nav {
+        width: 100%;
+        position: static;
+        display: flex;
+    }
+    .main-nav li {
+        margin: 0 0 0 1.5rem;
+    }
+/* Main */
+#main h1 {
+    font-size: 6.875rem;
+    color: var(--black);
+}
+#main p {
+    color: var(--black);
+}
+.main-date {
+    font-size: 3rem;
+}
+
+/* News */
+    .project-table td {
+        display: table-cell;
+    }
+    .project-date {
+        padding: 1.125rem 0 1rem 1rem;
+    }
+    .project-content {
+        padding: 1rem 1rem 1rem 0;
+    }
+}

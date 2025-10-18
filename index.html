@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="utf-8">
+        <title>Portfolio Website</title>
+        <meta name="description" content="개발자 포트폴리오 웹사이트">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap" rel="stylesheet">
+    <!-- CSS -->
+        <link rel="stylesheet" href="https://unpkg.com/destyle.css@1.0.5/destyle.css">
+        <link href="css/style.css" rel="stylesheet">
+    </head>
+
+	<body>
+        <header class="side-header">
+            <div class="profile-container">
+                <div class="profile-placeholder">👨‍💻</div>
+            </div>
+            <a class="profile-text">허경민(HeoKyungMin)</a><br><br>
+            <ul>
+                <li><a href="tel:01024268725">Phone</a></li>
+                <li><a href="mailto:your-email@example.com">E-mail</a></li>
+                <li><a href="https://www.youtube.com/" target="_blank">Youtube</a></li>
+                <li><a href="https://www.instagram.com/" target="_blank">Instagram</a></li>
+                <li><a href="https://github.com/your-username" target="_blank">GitHub</a></li>
+            </ul>
+        </header>
+        <header class="top-header">
+            <div class="wrapper">
+                <a class="logo" href="#main">About-Me-Web</a>
+                <nav>
+                    <button class="btn-menu">Menu</button>
+                    <ul class="main-nav">
+                        <li><a href="#main">Main</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#project">Project</a></li>
+                        <li><a href="#finally">Finally</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        
+
+        <section id="main">
+            <div class="wrapper">
+                <h1>메인 페이지</h1>
+                <p class="main-date">방문해 주셔서 감사합니다!</p>
+                <p>
+                    &nbsp;스크롤을 내려 제 소개를 봐주세요.<br><br><br><br>
+                </p>
+            </div>
+        </section>
+
+        <section id="about" class="wrapper">
+            <h2>About</h2>
+            <div class="about-placeholder">👨‍🎓</div>
+            <p class="about-text">
+                안녕하세요! 저는 신라대학교에서 컴퓨터소프트웨어공학부를 전공하고 있는 4학년 허경민이라고 합니다.<br>
+                컴퓨터 공학에 대한 열정으로 채워진 학업 생활을 펼치려 노력중에 있습니다.<br>
+                <br>
+                저는 다양한 분야에 관심을 가지고 있지만, 특히 게임 개발에 큰 관심을 가지고 있습니다.<br>
+                한국콘텐츠진흥원에 따르면 게임은 문화의 다양성을 증가시키고, 자아를 긍정적으로 발현하며, 여가를 적극적으로 활용하여,
+                    긍정적인 사회화 과정을 통해 스트레스를 해소하는 가능성을 가지고 있다고 합니다.<br>
+                그렇기에 게임을 통해 즐거움과 동기부여를 얻을 수 있다고 생각합니다.
+                    실제로 한국에서는 10명 중 7명이나 게임을 해봤을 정도로, 게임이 사람들의 일상에 스며들고 있습니다.<br>
+                <br>
+                그렇기에 저는 모바일 게임을 만드는 프로젝트를 통해 저는 게임 개발의 기초를 이해하고 게임을 만드는 데 필요한 기술을 습득했으며, 
+                앞으로도 게임 개발 분야의 지식과 경험을 더욱 쌓아나갈 생각입니다.
+            </p>
+        </section>
+
+        <section id="project">
+            <h2>Project</h2>
+            <div class="wrapper">
+                <table class="project-table">
+                    <tr>
+                        <td class="project-date project-header">프로젝트 이름</td>
+                        <td class="project-btn project-header">설명</td>
+                    </tr>
+                    <tr>
+                        <td class="project-date">슈팅 게임</td>
+                        <td class="project-btn"><a href="#shooting-game">클릭하여 이동</a></td>
+                    </tr>
+                    <tr>
+                        <td class="project-date">소셜 네트워크 서비스</td>
+                        <td class="project-btn"><a href="#social_network">클릭하여 이동</a></td>
+                    </tr>
+                    <tr>
+                        <td class="project-date">킬링 타임 게임</td>
+                        <td class="project-btn"><a href="#killing-time-game">클릭하여 이동</a></td>
+                    </tr>
+                    <tr>
+                        <td class="project-date">호텔 관리 시스템</td>
+                        <td class="project-btn"><a href="#hotel-management">클릭하여 이동</a></td>
+                    </tr>
+                    <tr>
+                        <td class="project-date">디지털 도어락 장치</td>
+                        <td class="project-btn"><a href="#door-lock">클릭하여 이동</a></td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+
+        <section id="shooting-game">
+            <h2>슈팅 게임</h2>
+            <div class="wrapper">
+                <p>
+                    이 프로젝트는 JAVA프로그래밍 수업에 만든 게임으로
+                    몰려오는 적들을 저지하여 높은 점수를 얻는 것을 목표로 하는 게임입니다.<br><br>
+                    사용된 언어 : JAVA<br>
+                    개발 환경 : 이클립스
+                </p>
+            </div>
+        </section>
+
+        <section id="social_network">
+            <h2>소셜 네트워크 서비스</h2>
+            <div class="wrapper">
+                <p>
+                    이 프로젝트는 고급 모바일 프로그래밍 수업에서 만든 소셜 네트워크 서비스 시스템입니다.<br>
+                    기능으로는 로그인, 포스트 관리(작성, 삭제), 팔로우/언팔로우, 태그 및 검색, 특정 유저 포스트만 보기, 
+                    페이징, 등 소셜 네트워크 서비스에 필요한 기능들을 제공합니다.<br><br>
+
+                    사용된 언어 : JavaScript, HTML, CSS<br>
+                    사용된 도구 : Database, Nodejs
+                </p>
+            </div>
+        </section>
+
+        <section id="killing-time-game" class="wrapper">
+            <h2>킬링 타임 게임</h2>
+            <p>
+                이 프로젝트는 모바일 프로그래밍 수업에 만든 게임 팩 형식(작은 게임이 여러 개 포함된)의 게임앱 입니다.<br><br>
+                사용 언어 : JAVA<br>
+                개발 환경 : Android Studio
+            </p>
+        </section>
+
+        <section id="hotel-management">
+            <h2>호텔 관리 시스템</h2>
+            <div class="wrapper">
+                <p>
+                    이 프로젝트는 소프트웨어 공학에서 만든 팀 프로젝트로 호텔 관리 시스템 계획서입니다.
+                    시스템 정의서, 문제 설명서, 유스케이스 목록 등 다양한 문서를 포함하고 있으며,
+                    이를 통해 프로젝트의 범위와 목표, 요구 사항 등을 상세히 기술하고 있습니다.
+                </p>
+                <div class="project-placeholder">🏨 호텔 관리 시스템 다이어그램</div>
+            </div>
+        </section>
+
+        <section id="door-lock" class="wrapper">
+            <h2>디지털 도어락 장치</h2>
+            <p>
+                이 프로젝트는 임베디드 시스템 수업에서 만든 디지털 도어락 장치입니다.<br>
+                기능으로는 도어락 기능(비밀번호 입력, 모터 회전, 자동 장금, LED표시)과 OLED를 사용하여 현재 온습도를 표시하는 등의 기능이 존재합니다.<br><br>
+                사용 언어 : C++
+            </p>
+        </section>
+
+        <section id="finally">
+            <h2>마치며</h2>
+            <div class="finally-div">
+                <p>
+                    앞으로는 더 다양한 주제를 다루고 더 많은 경험을 쌓을 수 있도록 노력하겠습니다.<br><br>
+                    여기까지 봐주셔서 <span class="thank-you">감사드립니다.</span><br><br>
+                </p>
+                <div class="finally-div-footer">
+                    <small>신라대학교 허경민 / 2024-05-27</small>
+                </div>
+            </div>
+        </section>
+
+    <!-- JavaScript -->
+        <script>
+            const btn = document.querySelector('.btn-menu');
+            const nav = document.querySelector('.main-nav');
+
+            btn.addEventListener('click', () => {
+                nav.classList.toggle('open-menu');
+                if(btn.innerHTML === 'Menu'){
+                    btn.innerHTML = 'Close';
+                } else {
+                    btn.innerHTML = 'Menu';
+                }
+            });
+        </script>
+	</body>
+</html>
